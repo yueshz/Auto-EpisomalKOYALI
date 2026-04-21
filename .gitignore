@@ -1,0 +1,24 @@
+# Reference genome files (large, auto-downloaded on first run)
+*.fasta
+*.fa
+*.fna
+*.gff
+*.gff3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Output files
+*_cassette.txt
+*_cassette.gb
+*_chopchop.csv
+*_chopchop.png
+batch_log_*.csv
+ha_match_summary_*.csv
+
+# Common OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python Episomalkoyali.py --gene_id YALI1_A06396g --out test_run)"
+    ]
+  }
+}
